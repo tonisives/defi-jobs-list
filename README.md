@@ -2,7 +2,7 @@
 
 A curated list of DeFi protocols and their job boards, automatically updated daily.
 
-**Last updated:** 2026-11-28
+**Last updated:** 2026-11-29
 
 **Total protocols:** 1042
 
@@ -604,9 +604,9 @@ A curated list of DeFi protocols and their job boards, automatically updated dai
 | Mesh | greenhouse | [https://boards.greenhouse.io/mesh](https://boards.greenhouse.io/mesh) |
 | [Meshswap](https://meshswap.fi) | greenhouse | [https://boards.greenhouse.io/mesh](https://boards.greenhouse.io/mesh) |
 | Messari | greenhouse | [https://boards.greenhouse.io/messari](https://boards.greenhouse.io/messari) |
-| [Meta Pool ETH](https://metapool.app) | bamboohr | [https://metalabs.bamboohr.com/careers](https://metalabs.bamboohr.com/careers) |
-| [Meta Pool mpSOL](https://www.metapool.app/stake?token=sol) | recruitee | [https://meta.recruitee.com](https://meta.recruitee.com) |
-| [Meta Pool Near](https://metapool.app) | recruitee | [https://meta.recruitee.com](https://meta.recruitee.com) |
+| [Meta Pool ETH](https://main.metapool.app/stake?token=ethereum) | bamboohr | [https://metalabs.bamboohr.com/careers](https://metalabs.bamboohr.com/careers) |
+| [Meta Pool mpSOL](https://sol.metapool.app) | recruitee | [https://meta.recruitee.com](https://meta.recruitee.com) |
+| [Meta Pool Near](https://main.metapool.app/stake?token=near) | recruitee | [https://meta.recruitee.com](https://meta.recruitee.com) |
 | [Meta Pool stIP](https://main.metapool.app/) | recruitee | [https://meta.recruitee.com](https://meta.recruitee.com) |
 | [MetaDAO](https://metadao.fi) | recruitee | [https://meta.recruitee.com](https://meta.recruitee.com) |
 | Metal Pay | ashby | [https://jobs.ashbyhq.com/metal](https://jobs.ashbyhq.com/metal) |
